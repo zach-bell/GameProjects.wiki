@@ -4,7 +4,7 @@
 <h3>1: The Rise and Fall of Pokemon GO</h3>
 <h4>Date: 1/19/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Rise-and-Fall-of-Pokemon-GO">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>2: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
