@@ -2,61 +2,62 @@
 <br>
 <br>
 <h3>1: The Rise and Fall of Pokemon GO</h3>
+<img src="https://www.pokemongo.com/static/assets/images/pokemon_go_logo.png" align="right" width="315" height="200" />
 <h4>Date: 1/19/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Rise-and-Fall-of-Pokemon-GO">Click here to read more</a>.
 <hr><br>
 <h3>2: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>3: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>4: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>5: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>6: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>7: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>8: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>9: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>10: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>11: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>12: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>13: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <h3>14: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
-<br>
+<hr><br>
 <br>
 <img src="https://i.imgflip.com/bd7na.jpg" width="200" height="150" />
 <br>
