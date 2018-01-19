@@ -1,12 +1,12 @@
 <p>This is not an average wiki page. This is just all the game reviews for the class.</p>
 <br>
 <br>
-<img src="https://www.pokemongo.com/static/assets/images/pokemon_go_logo.png" align="right" width="300" height="175" />
+<img src="https://www.pokemongo.com/static/assets/images/pokemon_go_logo.png" align="right" width="275" height="150" />
 <h3>1: The Rise and Fall of Pokemon GO</h3>
 <h4>Date: 1/19/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Rise-and-Fall-of-Pokemon-GO">Click here to read more</a>.
 <br><hr><br>
-<img src="https://cuindependent.com/new/wp-content/uploads/2017/10/sixteenNine.img_.png" align="right" width="350" height="175" />
+<img src="https://cuindependent.com/new/wp-content/uploads/2017/10/sixteenNine.img_.png" align="right" width="325" height="150" />
 <h3>2: Battlefront 2 and the Tyrant EA</h3>
 <h4>Date: 1/20/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Battlefront-2-and-the-tyrant-EA">Click here to read more</a>.
