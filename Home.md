@@ -57,4 +57,8 @@
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br>
+<br>
+<br>
+<br>
+<img src="https://i.imgflip.com/bd7na.jpg" width="200" height="150" />
 <p>This should end the document.</p>
