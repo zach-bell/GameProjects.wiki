@@ -1,9 +1,9 @@
 <img src="https://cuindependent.com/new/wp-content/uploads/2017/10/sixteenNine.img_.png" align="left" width="350" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
-Battlefront 2 had the potential to become a strong change for the company EA, but EA never cared from the start.
-</p><br><img src="" align="right" width="315" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
-
-</p><br><img src="" align="right" width="200" height="325" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
-
+Battlefront 2 had the potential to become a strong change for the company EA, but EA never cared from the start. EA has been the problem for every IP (intellectual property) they purchase, and it's almost as if the whole company has no interest in listening to their customers and how they feel at all. This is the biggest problem with not just Battlefront 2, but almost every game produced under EA has this same issue. EA itself.
+</p><br><img src="https://i.ytimg.com/vi/30lS1enGgcE/maxresdefault.jpg" align="right" width="315" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+Let's explain Battlefront 2 and how good of a game it is without EA. Battlefront 2 is a continuation of the reboot series of the popular StarWars games early 2000's. EA had purchased DICE studios and they had made a game with the Starwars feel, and a AAA budget. When you mix these aspects you get the potential to have a really successful game; but the first one in the series of the reboot felt like it was missing so much more than what the previous games had offered. It had a huge jump in players at the beginning of its life cycle and quickly dropped in player counts by the masses. DICE heard the community and understood what they needed to do. DICE continued little support for Battlefront, but began fixing all their issues to eventually release Battlefront 2. This was an extremely polished game. This is exactly what Battlefront should have been from the start. A story mode following the Starwars lore with help from Disney, a much better system of game play mechanics, and with more planned for future expansion.Battlefront 2 was cared and nurtured for by DICE and had a ton of effort put into it. But there was still one problem... EA.
+</p><br><img src="https://venturebeat.com/wp-content/uploads/2012/04/scumbag-ea-e1333564990397.jpeg" align="right" width="200" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+Battlefront 2 ended up being a horrible game all because of a single selfish and greedy producer, EA. Electronic Arts has always ignored the player outreach and ignored the consideration of the player base to every degree.
 </p><br><img src="" width="500" height="250" /><br><br><p>&nbsp;&nbsp;&nbsp;&nbsp;
 
 </p>
