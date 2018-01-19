@@ -8,7 +8,7 @@
 <br><br><hr><br>
 <img src="https://cuindependent.com/new/wp-content/uploads/2017/10/sixteenNine.img_.png" align="right" width="300" height="150" />
 <h3>2: Battlefront 2 and the Tyrant EA</h3>
-<h4>Date: 1/20/2018</h4>
+<h4>Date: 1/19/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Battlefront-2-and-the-tyrant-EA">Click here to read more</a>.
 <br><br><hr><br>
 <img src="https://cdn.shopify.com/s/files/1/0580/0965/files/no_man_s_sky_logo_large.jpg?10814777294167260247" align="right" width="300" height="150" />
