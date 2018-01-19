@@ -6,9 +6,10 @@
 <h4>Date: 1/19/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Rise-and-Fall-of-Pokemon-GO">Click here to read more</a>.
 <hr><br>
-<h3>2: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>.
+<img src="https://cuindependent.com/new/wp-content/uploads/2017/10/sixteenNine.img_.png" align="right" width="350" height="175" />
+<h3>2: Battlefront 2 and the Tyrant EA</h3>
+<h4>Date: 1/20/2018</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/Battlefront-2-and-the-tyrant-EA">Click here to read more</a>.
 <hr><br>
 <h3>3: Some nice game review title</h3>
 <h4>Date: </h4>
