@@ -1,5 +1,13 @@
 <p>This is not an average wiki page. This is just all the game reviews for the class.</p>
 <br>
+<style>
+h2 {
+   font-size: 75%;
+}
+h3 {
+   font-size: 75%;
+}
+</style>
 <br>
 <h2>1: Some nice game review title</h2>
 <h3>Date: </h3>
