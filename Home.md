@@ -11,8 +11,9 @@
 <h4>Date: 1/20/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Battlefront-2-and-the-tyrant-EA">Click here to read more</a>.
 <br><hr><br>
-<h3>3: Some nice game review title</h3>
-<h4>Date: </h4>
+<img src="https://cdn.shopify.com/s/files/1/0580/0965/files/no_man_s_sky_logo_large.jpg?10814777294167260247" align="right" width="300" height="150" />
+<h3>3: The Genius of Procedural Generation in No Man's Sky</h3>
+<h4>Date: 1/21/2018</h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
 <h3>4: Some nice game review title</h3>
