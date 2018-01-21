@@ -16,9 +16,10 @@
 <h4>Date: 1/20/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Genius-of-Procedural-Generation-in-No-Man's-Sky">Click here to read more</a>.
 <br><hr><br>
-<h3>4: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>.
+<img src="http://oceanofgames.com/wp-content/uploads/2016/09/Event0-Free-Download.jpg" align="right" width="300" height="150" />
+<h3>4: Event[0] and the Human like AI</h3>
+<h4>Date: 1/21/17</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/Event%5B0%5D-and-the-Human-like-AI">Click here to read more</a>.
 <br><hr><br>
 <h3>5: Some nice game review title</h3>
 <h4>Date: </h4>
