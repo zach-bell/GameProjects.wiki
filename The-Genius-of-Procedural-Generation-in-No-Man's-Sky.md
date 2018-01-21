@@ -5,14 +5,10 @@
 </p><br><img src="https://i.ytimg.com/vi/GJWuVwZO98s/maxresdefault.jpg" align="right" width="315" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
 Looking at the method No Man's Sky uses to create such a game, we need to understand what exactly procedural generation means. If something is 'procedurally' generated, that means that if we use a 'seed' or some random number that would represent the starting input, when we throw it into the algorithm, it will yield the same result; every time. Imagine a field filed with numbers on the ground. Let's say we run to some arbitrary location in the field. We look at the number, and it's the number 24, if we leave and someone else comes to the same field, and goes to the same spot, they will look down and see the number 24. It never moves and the number can't change, so someone will see it if they go to the same spot. This is the same for every other number in the field, we only looked at one of them, but they all remain the same. This is the concept behind procedural generation. We use some mathematical equation by throwing in a number, or know as a seed, and it gives us a result. Well, what if we want to see another number in the field? We would have to 'move' a certain amount of 'feet'. The same can be done in our procedural algorithm. We still have the same 'seed' to start off with, but now we can change one of the numbers in our equation, some 'constant', and move it up by a small amount. This will give us a different result, like as if we moved 1 foot on the field of numbers, and looked down to see 17. If we use our big math equation to put in a 'seed' and see the first result, and then increase our 'constant' by 1. We will get a different answer then the first result. But if we subtract our 'constant' by 1, we will get the same number of our first result. We basically just walked backward on the field of numbers and looked down.
 </p><br>
-<html>
-<head>
-<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;">
-</head>
-<body style="margin:0px;padding:0px;overflow:hidden">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/0jGaio87u3A?start=8" frameborder="1" allow="autoplay; encrypted-media" allowfullscreen></iframe></iframe>
-</body>
-</html>
+<div style="width:100%;height:100%;width: 820px; height: 461.25px; float: none; clear: both; margin: 2px auto;">
+  <embed src="http://www.youtube.com/v/GlIzuTQGgzs?version=3&amp;hl=en_US&amp;rel=0&amp;autohide=1&amp;autoplay=1" wmode="transparent" type="application/x-shockwave-flash" width="100%" height="100%" allowfullscreen="true" title="Adobe Flash Player">
+</div>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;
 
 </p><br><img src="" width="500" height="250" /><br><br><p>&nbsp;&nbsp;&nbsp;&nbsp;
