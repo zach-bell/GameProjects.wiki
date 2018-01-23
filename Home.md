@@ -18,7 +18,7 @@
 <br><hr><br>
 <img src="http://cdn.akamai.steamstatic.com/steam/apps/470260/header.jpg?t=1515241553" align="right" width="325" height="150" />
 <h3>4: Event[0] and the Human like AI</h3>
-<h4>Date: 1/21/17</h4>
+<h4>Date: 1/23/17</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Event%5B0%5D-and-the-Human-like-AI">Click here to read more</a>.
 <br><hr><br>
 <h3>5: Some nice game review title</h3>
