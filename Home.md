@@ -21,9 +21,10 @@
 <h4>Date: 1/23/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Event%5B0%5D-and-the-Human-like-AI">Click here to read more</a>.
 <br><hr><br>
-<h3>5: DOOM (2014) and the First Person Shooter Genre</h3>
+<img src="http://cdn.edgecast.steamstatic.com/steam/apps/379720/header.jpg?t=1500580744" align="right" width="325" height="150" />
+<h3>5: DOOM (2016) and the First Person Shooter Genre</h3>
 <h4>Date: 1/24/2018</h4>
-<a href="">Click here to read more</a>.
+<a href="https://github.com/zach-bell/GameProjects/wiki/DOOM-(2016)-and-the-First-Person-Shooter-Genre">Click here to read more</a>.
 <br><hr><br>
 <h3>6: Some nice game review title</h3>
 <h4>Date: </h4>
