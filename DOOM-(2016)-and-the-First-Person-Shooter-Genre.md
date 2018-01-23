@@ -1,0 +1,7 @@
+<img src="" align="left" width="200" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+The most recent DOOM game is a revisit on the popular game series DOOM. The original DOOM had been one of the first ever games in it's genre, First Person Shooter games. In the current day and age, the FPS genre has had one of the largest player base out of most of the other genres. This genre has also had a "formula" that most games released follow. Extremely linear gameplay where the players objective is to run from a position, enemies appear, the player takes cover, picks off the enemies one by one, rinse and repeat. There are vary little games in this genre that deviate from this formula because of the Call of Duty franchise alone. Call of Duty has been a continuous release of new games that copy and paste from the last game they created with little change at all. Some of the newest games, for example, Call of Duty: Infinite Warfare uses an exactly similar animation that had been used 9 games back in Call of Duty 4: Modern Warfare and still follows the same formula.
+</p><br><img src="" align="right" width="200" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+DOOM is a hard, fast paced game. DOOM puts itself on a standard above most other game titles within the FPS genre. This is a statement many other people who have played most of their games within the FPS genre could agree with.
+</p><br><img src="" align="left" width="350" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+
+</p>
