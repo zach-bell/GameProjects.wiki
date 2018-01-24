@@ -23,41 +23,50 @@
 <br><hr><br>
 <img src="http://cdn.edgecast.steamstatic.com/steam/apps/379720/header.jpg?t=1500580744" align="right" width="325" height="150" />
 <h3>5: DOOM (2016) and the First Person Shooter Genre</h3>
-<h4>Date: 1/24/2018</h4>
+<h4>Date: 1/23/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/DOOM-(2016)-and-the-First-Person-Shooter-Genre">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>6: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>7: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>8: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>9: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>10: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>11: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>12: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>13: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
+<img src="" align="right" width="325" height="150" />
 <h3>14: Some nice game review title</h3>
 <h4>Date: </h4>
 <a href="">Click here to read more</a>.
