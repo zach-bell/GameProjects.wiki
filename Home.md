@@ -34,7 +34,7 @@
 <img src="http://www.mweb.co.za/DesktopModules/DigArticle/MediaHandler.ashx?portalid=20&moduleid=5259&mediaid=6790&width=665&height=400" align="right" width="325" height="150" />
 <h3>7: Call of Duty and health systems</h3>
 <h4>Date: </h4>
-<a href="">Click here to read more</a>.
+<a href="https://github.com/zach-bell/GameProjects/wiki/Call-of-Duty-and-health-systems">Click here to read more</a>.
 <br><hr><br>
 <img src="" align="right" width="325" height="150" />
 <h3>8: Some nice game review title</h3>
