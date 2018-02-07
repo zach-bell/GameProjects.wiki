@@ -36,10 +36,10 @@
 <h4>Date: 2/6/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Call-of-Duty-and-health-systems">Click here to read more</a>.
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>8: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>.
+<img src="https://cdn.division.zone/uploads/2014/07/tom-clancys-the-division-logo.png" align="right" width="325" height="150" />
+<h3>8: Tom Clancy's problem with the Division</h3>
+<h4>Date: 2/7/2018</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/Tom-Clancy's-problem-with-the-Division">Click here to read more</a>.
 <br><hr><br>
 <img src="" align="right" width="325" height="150" />
 <h3>9: Some nice game review title</h3>
