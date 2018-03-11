@@ -1,9 +1,9 @@
 <img src="https://cdn.videogamesblogger.com/wp-content/uploads/2016/03/the-division-glitches-640x325.jpg" align="left" width="425" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
 Tom Clancy's The Division was supposed to be the next big action rpg to contend Destiny; But with the release of the game, more and more bugs surfaced like an infestation. On release it seemed as if there was absolutely no quality assurance of the game. Players were upset, but still dealt with the problems including myself where I ran into several unexplained bugs that wouldn't get fixed until a year after release. I stopped playing The Division because of the first big update which also had 80% of the player base drop the game as well. Most of the bug fixes didn't fix the major problems like glitches through the floors or how extremely easy it was to hack the game.
-</p><br><img src="http://s3-us-west-1.amazonaws.com/githyp-wpuploads/wp-content/uploads/2016/11/30183704/The-Division-Ubisoft-Launch-Number-Claim-graph.gif" align="right" width="315" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
-
+</p><br><img src="http://s3-us-west-1.amazonaws.com/githyp-wpuploads/wp-content/uploads/2016/11/30183704/The-Division-Ubisoft-Launch-Number-Claim-graph.gif" align="right" width="415" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
+A massive portion of the player base dropped from the game when Ubisoft didn't do anything to stop the hacking issue. The Division is dependent on online play, and the Dark Zone was expressed to be a crucial part of the games multiplayer, but they didn't have the foresight and the quality assurance to see the massive flaw with how they built the game from the start. All the variables dependent on player control are kept on client side and not server checked. This is probably the lowest security for insuring players don't exploit the game with external software. It was too easy to exploit the game with external software; it even worked with cheat engine. You can take cheat engine and have the game process at twice the speed and actually move twice as fast and shoot twice as fast compared to anyone else in the game.
 </p><br><img src="https://hackerbot.net/images/games/thedivision/the-division-aimbot-hacker.png" align="right" width="200" height="325" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
-
+Cheating eventually became such a common ground that it was cheater versus cheater in the dark zone. 
 </p><br><img src="" width="500" height="250" /><br><br><p>&nbsp;&nbsp;&nbsp;&nbsp;
 
 </p>
