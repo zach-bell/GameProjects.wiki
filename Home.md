@@ -41,10 +41,10 @@
 <h4>Date: 2/7/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Tom-Clancy's-problem-with-the-Division">Click here to read more</a>.
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>9: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>.
+<img src="https://vignette.wikia.nocookie.net/metalgear/images/c/cf/Metal-Gear-Survive-Logo.png/revision/latest?cb=20160819152846" align="right" width="325" height="150" />
+<h3>9: Will Metal Gear Solid Survive?</h3>
+<h4>Date: 3/13/2018</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/Will-Metal-Gear-Survive%3F">Click here to read more</a>.
 <br><hr><br>
 <img src="" align="right" width="325" height="150" />
 <h3>10: Some nice game review title</h3>
