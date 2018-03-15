@@ -1,4 +1,4 @@
-<img src="https://compass-ssl.xbox.com/assets/57/2d/572dc161-0e1c-4ff2-ae9f-bfc4d03ecb08.jpg?n=Cuphead_GLP-Page-Hero-1084_1920x600.jpg" width="700" height="275" /><br><br><p>&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://compass-ssl.xbox.com/assets/57/2d/572dc161-0e1c-4ff2-ae9f-bfc4d03ecb08.jpg?n=Cuphead_GLP-Page-Hero-1084_1920x600.jpg" width="700" height="250" /><br><br><p>&nbsp;&nbsp;&nbsp;&nbsp;
 Cuphead is 
 </p><br><img src="https://i.redd.it/6j0oaabh95pz.png" align="left" width="125" height="200" /><p>&nbsp;&nbsp;&nbsp;&nbsp;
 
