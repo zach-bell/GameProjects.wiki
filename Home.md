@@ -1,4 +1,4 @@
-<p>This is not an average wiki page. This is just all the game reviews for the class.</p>
+<p>This is not an average wiki page. This is just for all the game reviews for the class.</p>
 <br>
 <br>
 <img src="https://www.pokemongo.com/static/assets/images/pokemon_go_logo.png" align="right" width="275" height="150" />
