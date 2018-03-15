@@ -26,7 +26,7 @@
 <h4>Date: 1/23/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/DOOM-(2016)-and-the-First-Person-Shooter-Genre">Click here to read more</a>.
 <br><hr><br>
-<img src="https://hdwallsource.com/img/2014/5/skyrim-logo-11791-12169-hd-wallpapers.jpg" align="right" width="325" height="150" />
+<img src="https://hdwallsource.com/img/2014/5/skyrim-logo-11791-12169-hd-wallpapers.jpg" align="right" width="275" height="150" />
 <h3>6: Skyrim and Why It Won't Die</h3>
 <h4>Date: 1/25/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Skyrim-and-Why-It-Won't-Die">Click here to read more</a>.
