@@ -46,9 +46,9 @@
 <h4>Date: 3/13/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Will-Metal-Gear-Survive%3F">Click here to read more</a>.
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>10: Some nice game review title</h3>
-<h4>Date: </h4>
+<img src="http://www.cupheadgame.com/img/cuphead_header.png" align="right" width="170" height="150" />
+<h3>10: Is Cuphead too Difficult?</h3>
+<h4>Date: 3/15/2018</h4>
 <a href="">Click here to read more</a>.
 <br><hr><br>
 <img src="" align="right" width="325" height="150" />
