@@ -51,10 +51,10 @@
 <h4>Date: 3/15/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/Is-Cuphead-too-difficult%3F">Click here to read more</a>
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>11: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>
+<img src="https://cdn.wccftech.com/wp-content/uploads/2015/08/metal_gear_solid__the_phantom_pain_poster_by_spacedelusion-d5zoce8.png" align="right" width="150" height="150" />
+<h3>11: The Phantom Pain's AI</h3>
+<h4>Date: 3/16/2018</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/The-Phantom-Pain's-AI">Click here to read more</a>
 <br><hr><br>
 <img src="" align="right" width="325" height="150" />
 <h3>12: Some nice game review title</h3>
