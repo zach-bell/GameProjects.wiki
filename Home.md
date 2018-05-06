@@ -61,16 +61,6 @@
 <h4>Date: </h4>
 <a href="">Click here to read more</a>
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>13: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>
-<br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>14: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>
-<br><hr><br>
 <br>
 <img src="https://i.imgflip.com/bd7na.jpg" width="200" height="150" />
 <br>
