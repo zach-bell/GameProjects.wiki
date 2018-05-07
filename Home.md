@@ -56,10 +56,10 @@
 <h4>Date: 3/16/2018</h4>
 <a href="https://github.com/zach-bell/GameProjects/wiki/The-Phantom-Pain's-AI">Click here to read more</a>
 <br><hr><br>
-<img src="" align="right" width="325" height="150" />
-<h3>12: Some nice game review title</h3>
-<h4>Date: </h4>
-<a href="">Click here to read more</a>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Fortnite.png" align="right" width="325" height="150" />
+<h3>12: Fortnite has taken the market by storm</h3>
+<h4>Date: 5/6/2018</h4>
+<a href="https://github.com/zach-bell/GameProjects/wiki/Fortnite-has-taken-the-market-by-storm">Click here to read more</a>
 <br><hr><br>
 <br>
 <img src="https://i.imgflip.com/bd7na.jpg" width="200" height="150" />
